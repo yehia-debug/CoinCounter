@@ -6,7 +6,7 @@ from src import evaluate
 
 
 def test_truth_counts_match_coco():
-    if not evaluate.DATA.exists():
+    if not (evaluate.DATA / "valid" / "_annotations.coco.json").exists():
         pytest.skip("labelled photos not in data/raw")
     rows = list(evaluate.load_truth())
     assert len(rows) == 13  # 9 valid + 4 test
