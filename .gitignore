@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# User inputs and results can be personal or large: keep them out of git.
+data/raw/*
+data/output/*
+data/debug/*
+# Evaluation: keep the results table, not the annotated images.
+data/eval/*
+!data/eval/results.csv
+!data/**/.gitkeep
+
+# Local assistant notes
+CLAUDE.md
+.claude/
